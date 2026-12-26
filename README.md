@@ -1,38 +1,13 @@
-# 👋 Hi, I'm Pedro Lucas
+<p><picture><source media="(max-width: 600px)" srcset="board/sign-m.svg"><img src="board/sign.svg" width="100%" align="top" alt="Pedro Lucas, full stack developer, São Paulo"></picture><a href="https://filodly.vercel.app"><picture><source media="(max-width: 600px)" srcset="board/filodly-m.svg"><img src="board/filodly.svg" width="100%" align="top" alt="Filodly: React, Fastify and PostgreSQL. Live."></picture></a><picture><source media="(max-width: 600px)" srcset="board/financeia-m.svg"><img src="board/financeia.svg" width="100%" align="top" alt="FinanceIA: React, NestJS, PostgreSQL and Groq. Landed."></picture><a href="https://github.com/plpedreira/api-support-tickets"><picture><source media="(max-width: 600px)" srcset="board/tickets-m.svg"><img src="board/tickets.svg" width="100%" align="top" alt="Tickets API: Node.js, no framework. Landed."></picture></a><a href="https://github.com/plpedreira/pokedex"><picture><source media="(max-width: 600px)" srcset="board/pokedex-m.svg"><img src="board/pokedex.svg" width="100%" align="top" alt="Pokédex: HTML, CSS and JavaScript. Landed."></picture></a><a href="mailto:plpedreira03@gmail.com"><picture><source media="(max-width: 600px)" srcset="board/first-job-m.svg"><img src="board/first-job.svg" width="100%" align="top" alt="First dev job: junior, intern or trainee. Boarding."></picture></a></p>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=58A6FF&size=24&center=true&vCenter=true&width=600&lines=Fullstack+Developer;React+%7C+Node.js;Always+learning+new+things)
+I'm a full stack developer with a Computer Science degree, and the interface is my favorite part to build. I'm looking for my first job in tech, as a junior, intern or trainee: **[plpedreira03@gmail.com](mailto:plpedreira03@gmail.com)**
 
----
+**365, [Filodly](https://filodly.vercel.app).** One philosophy for each day of the year. You swipe through cards to find the ones you like, and it suggests related ones by comparing the texts right in your browser, no AI needed. [Code](https://github.com/plpedreira/filodly)
 
-## 💫 About Me
-- 🚀 Open to new opportunities in tech  
-- 🎓 Final-year Computer Science student focused on web development  
-- ⚡ Building scalable apps and improving through real projects  
-- 📩 Contact: plpedreira03@gmail.com  
+**TGI, FinanceIA.** My graduation project ("TGI" in Portuguese): a personal finance manager that uses Llama models to turn your spending into insights.
 
----
+**3333, [Tickets API](https://github.com/plpedreira/api-support-tickets).** Create, update and track support tickets. I wrote the routing and middleware by hand on plain Node.js, with no framework, to practice back end. It runs on port 3333.
 
-## 🚀 Projects
+**151, [Pokédex](https://github.com/plpedreira/pokedex).** Look up the original 151 by number, with art by an illustrator I teamed up with.
 
-- 🧾 **[API Support Tickets](https://github.com/plpedreira/api-support-tickets)**  
-  Node.js backend for managing support tickets (CRUD + tracking)
-
-- 🧩 **[Pokédex](https://github.com/plpedreira/pokedex)**  
-  Frontend app with custom UI displaying Pokémon data
-
-- 🌐 **[HDC Host](https://github.com/plpedreira/hdc-host)**  
-  Responsive institutional website (landing page style)
-
----
-
-## 💻 Tech Stack
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=plpedreira&color=blue)
+I mostly work with TypeScript, React, Node.js, NestJS, Fastify, Prisma, PostgreSQL and Docker. I've also studied Python, Java, Kotlin and MongoDB.
